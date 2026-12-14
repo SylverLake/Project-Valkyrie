@@ -6,10 +6,10 @@ Milestone: M00 — Foundation. Current task: [[Tasks/M00-001]] (ready, not start
 |---|---|
 | M00-001 Environment inventory | Ready |
 | M00-002 Toolchain selection/install | Blocked on M00-001 review |
-| M00-003 Git and project initialization | Blocked on M00-002 |
-| M00-004 Compile and smoke test | Blocked on M00-003 |
+| M00-003 Git and project initialization | Partial: repo pushed (9357089); UE project scaffold on task/m01-001-movement pending review |
+| M00-004 Compile and smoke test | Blocked on M00-002 (first compile at home) |
 | M00-005 Network smoke test | Blocked on M00-004 |
 | M00-006 Packaged dedicated server | Open; source engine/storage approval needed |
-| M01-001 Movement baseline | Draft only; not authorized |
+| M01-001 Movement baseline | Lead-authorized early code authoring 2026-12-14; C++ on task/m01-001-movement; compile/PIE NOT RUN (no local toolchain) |
 
-No engine version pinned. No Git commit or remote. No test results. No new software spending approved. No BF2 asset rights obtained. Content register pending audit. Update after actual implementation evidence; reports live in `Reports/`.
+No engine version pinned. No local compile or test results (toolchain not installed on work machine; home machine pending M00-002). Repository live at github.com/SylverLake/Project-Valkyrie. Lead authorized early M01-001 code authoring on 2026-12-14 (order deviation recorded in M01-001 report). No new software spending approved. No BF2 asset rights obtained. Content register pending audit. Update after actual implementation evidence; reports live in `Reports/`.

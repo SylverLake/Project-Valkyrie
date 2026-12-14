@@ -11,5 +11,6 @@ Milestone: M00 — Foundation. Current task: [[Tasks/M00-001]] (ready, not start
 | M00-005 Network smoke test | Blocked on M00-004 |
 | M00-006 Packaged dedicated server | Open; source engine/storage approval needed |
 | M01-001 Movement baseline | Lead-authorized early code authoring 2026-12-14; C++ on task/m01-001-movement; compile/PIE NOT RUN (no local toolchain) |
+| M01-002 Sprint/stamina, stances, health (proposed draft) | Lead-authorized bulk coding 2026-12-14; C++ on task/m01-002-stamina-stances-health (stacked on M01-001 branch); compile/PIE NOT RUN; task card pending ChatGPT ratification |
 
 No engine version pinned. No local compile or test results (toolchain not installed on work machine; home machine pending M00-002). Repository live at github.com/SylverLake/Project-Valkyrie. Lead authorized early M01-001 code authoring on 2026-12-14 (order deviation recorded in M01-001 report). No new software spending approved. No BF2 asset rights obtained. Content register pending audit. Update after actual implementation evidence; reports live in `Reports/`.

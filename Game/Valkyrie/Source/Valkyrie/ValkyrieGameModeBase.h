@@ -11,4 +11,12 @@ class VALKYRIE_API AValkyrieGameModeBase : public AGameModeBase
 
 public:
 	AValkyrieGameModeBase();
+
+	void NotifyPlayerDeath(AController* InstigatedBy, AController* DeadController);
+
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Valkyrie|Respawn", meta = (ClampMin = "0"))
+	float RespawnDelaySeconds = 3.0f;
+
+protected:
+	void RespawnPlayer(AController* DeadController);
 };
